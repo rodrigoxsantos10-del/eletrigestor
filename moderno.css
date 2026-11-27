@@ -22,3 +22,4 @@ nav { gap: 12px; }
 @media (max-width: 360px) { .zap-txt { display: none; } .nav-zap { padding: 0 10px; } }
 @media (prefers-reduced-motion: reduce) { .float-wpp::before { animation: none; } }
 @media (max-width: 900px) { .ig-txt { display: none; } .nav-ig { padding: 0 4px; } }
+.h1-kicker { display: block; font-family: 'DM Sans', sans-serif; font-size: clamp(15px, 2.2vw, 20px); letter-spacing: 3px; text-transform: uppercase; color: #FFD600; font-weight: 700; margin-bottom: 14px; }
