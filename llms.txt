@@ -26,3 +26,11 @@
 
 ## Página principal
 - https://rodrigoxsantos10-del.github.io/eletrigestor/
+
+## Guias para eletricista
+- App de orçamento para eletricista: https://rodrigoxsantos10-del.github.io/eletrigestor/app-orcamento-eletricista/
+- Como fazer orçamento de serviço elétrico: https://rodrigoxsantos10-del.github.io/eletrigestor/como-fazer-orcamento-eletricista/
+- Como calcular o preço do serviço de eletricista: https://rodrigoxsantos10-del.github.io/eletrigestor/como-cobrar-servico-eletricista/
+- Controle financeiro para eletricista autônomo: https://rodrigoxsantos10-del.github.io/eletrigestor/controle-financeiro-eletricista/
+- Cliente disse que já pagou? Controle de pagamentos: https://rodrigoxsantos10-del.github.io/eletrigestor/cliente-disse-que-ja-pagou/
+- Planilha, caderno ou aplicativo para eletricista: https://rodrigoxsantos10-del.github.io/eletrigestor/planilha-ou-aplicativo-eletricista/
