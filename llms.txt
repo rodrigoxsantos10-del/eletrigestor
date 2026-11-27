@@ -1,0 +1,28 @@
+# EletriGestor PRO
+
+> Aplicativo de gestão e orçamento para eletricistas, criado por um eletricista de Luziânia-GO (MS Manutenção Residencial e Industrial). Funciona no celular Android e no navegador do iPhone. Vendido em todo o Brasil.
+
+## O que o app faz
+- Orçamento em PDF profissional com os dados da empresa, enviado pelo WhatsApp
+- Lista de materiais em PDF separada para o cliente comprar
+- Almoxarifado digital com mais de 100 materiais elétricos cadastrados
+- Controle de pagamentos totais e parciais: mostra quem pagou e quanto ainda falta receber
+- Cadastro de clientes com histórico de serviços
+- Dashboard financeiro com faturamento, despesas, lucro e meta mensal
+- Calculadora de preços (hora, materiais, deslocamento e impostos)
+- Relatório fiscal do Simples Nacional
+
+## Preço e compra
+- Licença anual (12 meses): R$ 497, parcelável no cartão
+- Compra pela Hotmart: https://go.hotmart.com/V107237160K
+- Licença individual, até 2 aparelhos
+- Entrega: Área de Membros da Hotmart, logo após a confirmação do pagamento
+
+## Contato e suporte
+- WhatsApp: (61) 98121-4135 (segunda a sábado)
+- Instagram: https://instagram.com/eletrigestor.pro
+- TikTok: https://www.tiktok.com/@eletrigestor.pro
+- Empresa: MS Manutenção Residencial e Industrial, CNPJ 56.964.600/0001-24, Luziânia-GO
+
+## Página principal
+- https://rodrigoxsantos10-del.github.io/eletrigestor/
