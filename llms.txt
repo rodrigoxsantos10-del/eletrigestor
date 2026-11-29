@@ -1,6 +1,6 @@
 # EletriGestor PRO
 
-> Aplicativo de gestão e orçamento para eletricistas, criado por um eletricista de Luziânia-GO (MS Manutenção Residencial e Industrial). Funciona no celular Android e no navegador do iPhone. Vendido em todo o Brasil.
+> Aplicativo de gestão e orçamento para eletricistas, criado por um eletricista de Luziânia-GO (MS Manutenção Residencial e Industrial). Funciona em celulares Android. Vendido em todo o Brasil.
 
 ## O que o app faz
 - Orçamento em PDF profissional com os dados da empresa, enviado pelo WhatsApp
